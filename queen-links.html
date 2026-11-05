@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotel Highway Queen — Book Now</title>
+<style>
+  :root{
+    --bg:#fdf6ec; --surface:#ffffff; --text:#2a1a0f; --muted:#7a6a5a;
+    --gold:#c9972e; --gold2:#e8b84b; --accent:#b8402a;
+    --call:#1fae5c; --wa:#25D366; --dir:#2563eb;
+    box-sizing:border-box;
+    padding-top:env(safe-area-inset-top,0px);
+    padding-bottom:env(safe-area-inset-bottom,0px);
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1c140c; --surface:#2a1f15; --text:#f3e9da; --muted:#b8a890;
+      --gold:#e8b84b; --gold2:#f3cb6e; --accent:#e05b3f;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1c140c; --surface:#2a1f15; --text:#f3e9da; --muted:#b8a890;
+    --gold:#e8b84b; --gold2:#f3cb6e; --accent:#e05b3f;
+  }
+  html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%;}
+  body{
+    margin:0; min-height:100%; background:var(--bg); color:var(--text);
+    font-family:'Georgia',serif; padding:18px 16px 40px;
+  }
+  .wrap{max-width:460px;margin:0 auto;}
+  header{text-align:center;padding:10px 0 18px;}
+  .crown{font-size:38px;line-height:1;}
+  h1{font-size:22px;margin:6px 0 2px;letter-spacing:.5px;}
+  h1 em{color:var(--gold);font-style:italic;}
+  .tagline{color:var(--muted);font-size:13px;margin:0 0 4px;}
+  .rating{font-size:12px;color:var(--gold);font-weight:bold;}
+  .book-banner{
+    text-align:center;font-size:17px;font-weight:bold;margin:14px 0 10px;
+    background:linear-gradient(90deg,var(--gold),var(--gold2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .cta-row{display:flex;gap:10px;margin:14px 0 22px;}
+  .cta{
+    flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:4px;padding:12px 6px;border-radius:16px;color:#fff;font-weight:bold;
+    font-size:12.5px;text-decoration:none;font-family:sans-serif;
+    box-shadow:0 4px 14px rgba(0,0,0,.18);
+    animation:pulse 2.2s infinite;
+  }
+  .cta .icon{font-size:20px;}
+  .cta.call{background:linear-gradient(135deg,var(--call),#0d7a3c);}
+  .cta.wa{background:linear-gradient(135deg,var(--wa),#128c45);animation-delay:.3s;}
+  .cta.dir{background:linear-gradient(135deg,var(--dir),#1e40af);animation-delay:.6s;}
+  @keyframes pulse{
+    0%,100%{transform:scale(1);box-shadow:0 4px 14px rgba(0,0,0,.18);}
+    50%{transform:scale(1.045);box-shadow:0 6px 20px rgba(0,0,0,.28);}
+  }
+  .section-title{
+    font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);
+    margin:26px 0 10px;text-align:center;font-family:sans-serif;
+  }
+  .ota-grid{display:flex;flex-direction:column;gap:10px;}
+  .ota{
+    display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;
+    text-decoration:none;color:#fff;font-family:sans-serif;font-weight:700;
+    font-size:14.5px;position:relative;overflow:hidden;
+    transition:transform .15s; box-shadow:0 3px 10px rgba(0,0,0,.15);
+  }
+  .ota:active{transform:scale(.97);}
+  .ota .badge{
+    width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.22);
+    display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900;
+    flex-shrink:0;
+  }
+  .ota .sub{display:block;font-size:11px;font-weight:400;opacity:.9;margin-top:1px;}
+  .ota .go{margin-left:auto;font-size:18px;opacity:.85;}
+  .ota.official{background:linear-gradient(135deg,var(--accent),#8a2d1c);}
+  .ota.booking{background:linear-gradient(135deg,#003580,#002355);}
+  .ota.agoda{background:linear-gradient(135deg,#5a1f8c,#3a1260);}
+  .ota.mmt{background:linear-gradient(135deg,#e74c3c,#c0392b);}
+  .ota.goibibo{background:linear-gradient(135deg,#ef6c1a,#d35400);}
+  .ota.expedia{background:linear-gradient(135deg,#fbcc2e,#e0a800);color:#2a1a0f;}
+  .ota.expedia .sub{color:#4a3a20;}
+  .ota.tripadvisor{background:linear-gradient(135deg,#34e0a1,#00af87);}
+
+  .room-card{
+    background:var(--surface);border-radius:16px;padding:14px 16px;margin-bottom:12px;
+    border:1px solid rgba(201,151,46,.3); font-family:sans-serif;
+  }
+  .room-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;}
+  .room-name{font-weight:700;font-size:15px;}
+  .room-price{color:var(--accent);font-weight:800;font-size:15px;white-space:nowrap;}
+  .room-price small{font-size:10px;font-weight:400;color:var(--muted);display:block;text-align:right;}
+  .room-desc{font-size:12.5px;color:var(--muted);margin:6px 0 10px;}
+  .room-btns{display:flex;gap:8px;}
+  .room-btns a{
+    flex:1;text-align:center;padding:9px 6px;border-radius:10px;font-size:12px;
+    font-weight:700;text-decoration:none;
+  }
+  .room-btns .view{background:transparent;border:1.5px solid var(--gold);color:var(--gold);}
+  .room-btns .wa-btn{background:var(--wa);color:#fff;}
+
+  footer{text-align:center;margin-top:30px;color:var(--muted);font-size:11px;font-family:sans-serif;}
+  footer a{color:var(--gold);text-decoration:none;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="crown">👑</div>
+    <h1>Hotel Highway <em>Queen</em></h1>
+    <p class="tagline">NH-48, Ram Nagar, Dudu — Jaipur ↔ Ajmer</p>
+    <p class="rating">⭐ 4.8 Rated · 1000+ Reviews</p>
+  </header>
+
+  <p class="book-banner">Book Your Room in Queen 👑</p>
+
+  <div class="cta-row">
+    <a class="cta call" href="tel:+919414449992"><span class="icon">📞</span>Call Now</a>
+    <a class="cta wa" href="https://wa.me/919414449992?text=Hello%21%20I%20would%20like%20to%20book%20a%20room%20at%20Hotel%20Highway%20Queen." target="_blank" rel="noopener"><span class="icon">💬</span>WhatsApp</a>
+    <a class="cta dir" href="https://maps.google.com/?q=Hotel%20Highway%20Queen%20Ram%20Nagar%20Dudu%20Jaipur" target="_blank" rel="noopener"><span class="icon">📍</span>Directions</a>
+  </div>
+
+  <p class="section-title">Book on Any Platform</p>
+  <div class="ota-grid">
+    <a class="ota official" href="https://hotelhighwayqueen.com" target="_blank" rel="noopener">
+      <span class="badge">Q</span>
+      <span>Official Website<span class="sub">Best rate guaranteed, no middleman</span></span>
+      <span class="go">→</span>
+    </a>
+    <a class="ota booking" href="https://www.booking.com/searchresults.html?aid=356980&label=gog235jc-10CAsobEISaGlnaHdheS1xdWVlbi1kdWR1SDNYA2hsiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKTvoXUBsACAdICJDJmN2IwZDVlLTQ4Y2QtNGRjMi1hYWVjLTU0YTFlYTkzYmNkNNgCAeACAQ&city=-2093797&highlighted_hotels=16190650" target="_blank" rel="noopener">
+      <span class="badge">B</span>
+      <span>Booking.com<span class="sub">Free cancellation available</span></span>
+      <span class="go">→</span>
+    </a>
+    <a class="ota agoda" href="https://www.agoda.com/en-in/hotel-highway-queen/hotel/wadgaon-in.html?cid=1844104&ds=J7rMUwSz%2BlNgF%2BHt" target="_blank" rel="noopener">
+      <span class="badge">A</span>
+      <span>Agoda<span class="sub">Great for Asian travellers</span></span>
+      <span class="go">→</span>
+    </a>
+    <a class="ota mmt" href="https://www.makemytrip.com/hotels/hotel_highway_queen-details-mauzamabad.html" target="_blank" rel="noopener">
+      <span class="badge">M</span>
+      <span>MakeMyTrip<span class="sub">Best for Indian travellers</span></span>
+      <span class="go">→</span>
+    </a>
+    <a class="ota goibibo" href="https://www.goibibo.com/hotels/highway-queen-hotel-in-mauzamabad-202604191454128753/" target="_blank" rel="noopener">
+      <span class="badge">G</span>
+      <span>Goibibo<span class="sub">Wallet cashback offers</span></span>
+      <span class="go">→</span>
+    </a>
+    <a class="ota expedia" href="https://www.expedia.co.in/Dudu-Hotels-HOTEL-HIGHWAY-QUEEN.h129216319.Hotel-Information" target="_blank" rel="noopener">
+      <span class="badge">E</span>
+      <span>Expedia<span class="sub">Best for international guests</span></span>
+      <span class="go">→</span>
+    </a>
+    <a class="ota tripadvisor" href="https://www.tripadvisor.co.uk/Restaurant_Review-g10748459-d34616192-Reviews-Hotel_Highway_Queen-Jaipur_District_Rajasthan.html" target="_blank" rel="noopener">
+      <span class="badge">T</span>
+      <span>TripAdvisor<span class="sub">See reviews & ratings</span></span>
+      <span class="go">→</span>
+    </a>
+  </div>
+
+  <p class="section-title">Rooms & Pricing</p>
+
+  <div class="room-card">
+    <div class="room-top">
+      <span class="room-name">Deluxe Room</span>
+      <span class="room-price">₹2,200<small>+gst / night</small></span>
+    </div>
+    <p class="room-desc">King/Queen bed · Free WiFi · Smart LED TV · AC · 24/7 room service</p>
+    <div class="room-btns">
+      <a class="view" href="https://hotelhighwayqueen.com/deluxe.html" target="_blank" rel="noopener">View Details</a>
+      <a class="wa-btn" href="https://wa.me/919414449992?text=Hello%21%20I%20want%20to%20book%20Deluxe%20Room." target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="room-card">
+    <div class="room-top">
+      <span class="room-name">Super Deluxe Room</span>
+      <span class="room-price">₹2,900<small>+gst / night</small></span>
+    </div>
+    <p class="room-desc">Spacious premium room · Bathtub · Free WiFi · Free Parking · Enhanced security</p>
+    <div class="room-btns">
+      <a class="view" href="https://hotelhighwayqueen.com/super-deluxe.html" target="_blank" rel="noopener">View Details</a>
+      <a class="wa-btn" href="https://wa.me/919414449992?text=Hello%21%20I%20want%20to%20book%20Super%20Deluxe%20Room." target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="room-card">
+    <div class="room-top">
+      <span class="room-name">Deluxe with Balcony</span>
+      <span class="room-price">₹2,400<small>+gst / night</small></span>
+    </div>
+    <p class="room-desc">Private balcony, scenic highway views · Free WiFi · Laundry on request</p>
+    <div class="room-btns">
+      <a class="view" href="https://hotelhighwayqueen.com/balcony.html" target="_blank" rel="noopener">View Details</a>
+      <a class="wa-btn" href="https://wa.me/919414449992?text=Hello%21%20I%20want%20to%20book%20Deluxe%20Balcony%20Room." target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </div>
+
+  <footer>
+    "बिन चखे न जाना, क्वीन का खाना" · Ram Nagar, Dudu, Jaipur 303008<br>
+    <a href="https://www.instagram.com/hotelhighwayqueen" target="_blank" rel="noopener">@hotelhighwayqueen</a> on Instagram
+  </footer>
+
+</div>
+</body>
+</html>
