@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Digital Dudu Studio | Websites, Hotel Marketing &amp; Digital Growth</title>
+<meta name="description" content="We help businesses build a powerful online presence through website development, hotel digital solutions, OTA management, SEO and creative content.">
+<meta name="theme-color" content="#F7F2E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--iv:#F7F2E8;--pp:#FFFDF8;--ink:#16171D;--dim:#5B5C66;--cb:#2454EF;--cbd:#132C8C;--ap:#FF9A62;--li:#B9A6FF;--bl:#FFD3C2;--ln:rgba(22,23,29,.12);--ease:cubic-bezier(.22,.61,.36,1);
+--d:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;--b:'DM Sans',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--sh:0 30px 60px -20px rgba(19,44,140,.28),0 8px 18px rgba(22,23,29,.06)}
+*{box-sizing:border-box}
+html{overflow-x:clip}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--iv);color:var(--ink);font:400 15.5px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom,0px)}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.09;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}::selection{background:var(--cb);color:#fff}
+:focus-visible{outline:2px solid var(--cb);outline-offset:3px;border-radius:6px}
+.in{max-width:1040px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+section{position:relative;padding:84px 0;overflow:hidden}
+h1,h2,h3{font-family:var(--d);margin:0;letter-spacing:-.03em;line-height:1.02}
+h2{font-size:clamp(2.1rem,7vw,3.7rem);font-weight:800;margin-bottom:30px}
+.lab{display:flex;align-items:center;gap:10px;font-weight:700;font-size:13.5px;color:var(--dim);margin-bottom:14px}
+.lab::before{content:"";width:28px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--cb),var(--ap))}
+.bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+.bg>*{position:absolute}
+.orb{border-radius:50%;filter:blur(60px);animation:fl 22s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(30px,-26px) scale(1.08)}}
+/* curtain */
+.curtain{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;font:800 clamp(3rem,16vw,7rem)/1 var(--d);color:var(--iv);letter-spacing:-.05em;animation:cur 1s 1s var(--ease) forwards}
+.curtain span{animation:pop .9s var(--ease) both}
+.curtain span:nth-child(2){animation-delay:.12s;color:var(--ap)}.curtain span:nth-child(3){animation-delay:.24s;color:#7C9BFF}
+@keyframes pop{from{opacity:0;transform:translateY(40px) rotateX(-70deg)}}
+@keyframes cur{to{transform:translateY(-101%);visibility:hidden}}
+/* nav */
+nav{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));z-index:60;translate:-50% -90px;display:flex;align-items:center;gap:4px;padding:6px;border-radius:99px;background:rgba(255,253,248,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--ln);box-shadow:var(--sh);transition:translate .5s var(--ease);max-width:calc(100% - 24px)}
+nav.on{translate:-50% 0}
+nav a{font-size:13px;font-weight:700;padding:8px 13px;border-radius:99px;color:var(--dim);white-space:nowrap;transition:background .2s,color .2s}
+nav a.mk{background:var(--ink);color:var(--iv)}nav a.act{background:var(--cb);color:#fff}
+/* hero */
+.hero{padding:calc(40px + env(safe-area-inset-top,0px)) 0 70px;text-align:center;background:radial-gradient(ellipse 70% 50% at 85% 0,rgba(36,84,239,.28),transparent 70%),radial-gradient(ellipse 60% 45% at 5% 30%,rgba(255,154,98,.34),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 100%,rgba(185,166,255,.35),transparent 70%),var(--iv)}
+.rib{left:-5%;top:6%;width:110%;height:420px;opacity:.85;animation:sw 14s ease-in-out infinite alternate}
+@keyframes sw{to{transform:translateX(-4%) skewY(2deg)}}
+.stage{position:relative;height:clamp(250px,52vw,420px);perspective:900px;margin:0 auto 6px;max-width:760px}
+.L{position:absolute;transform:translate3d(calc(var(--px,0)*var(--k)*1px),calc(var(--py,0)*var(--k)*1px),0)}
+.word{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(6.5rem,31vw,15rem)/1 var(--d);letter-spacing:-.06em;color:#3F67F5;transform:rotateX(calc(var(--py,0)*-9deg)) rotateY(calc(var(--px,0)*12deg));text-shadow:1px 1px 0 #1f49d6,2px 2px 0 #1d45cc,3px 3px 0 #1b40c2,4px 4px 0 #1939b6,5px 5px 0 #1735ac,6px 6px 0 #1531a2,7px 7px 0 #132d98,8px 8px 0 #11298e,9px 9px 0 #0f2584,10px 10px 0 #0d217a,24px 34px 44px rgba(19,44,140,.38)}
+.cube{width:76px;height:76px;transform-style:preserve-3d;animation:cb 18s linear infinite}
+.cube i{position:absolute;inset:0;border:1px solid rgba(255,255,255,.9);background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(185,166,255,.4));box-shadow:inset 0 0 22px rgba(36,84,239,.3)}
+.cube i:nth-child(1){transform:translateZ(38px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(38px)}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(38px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(38px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(38px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(38px)}
+@keyframes cb{to{transform:rotateX(360deg) rotateY(360deg)}}
+.ring{width:clamp(90px,20vw,150px);aspect-ratio:1;border-radius:50%;border:13px solid var(--cb);border-top-color:var(--ap);border-left-color:var(--li);transform:rotateX(68deg);animation:rg 9s linear infinite;box-shadow:0 0 30px rgba(36,84,239,.3)}
+@keyframes rg{to{transform:rotateX(68deg) rotateZ(360deg)}}
+.sph{display:block;width:clamp(46px,10vw,74px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff,var(--ap) 40%,#E3552B);box-shadow:0 22px 30px -8px rgba(227,85,43,.45);animation:bob 6s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 -16px}}
+.hero h1{font-size:clamp(2.1rem,7.6vw,4rem);font-weight:800}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln span{display:block;transform:translateY(105%);animation:up .9s var(--ease) forwards}
+.hero h1 .ln:nth-child(1) span{animation-delay:1.45s}.hero h1 .ln:nth-child(2) span{animation-delay:1.6s}
+@keyframes up{to{transform:none}}
+.ent{opacity:0;animation:en .8s var(--ease) forwards;animation-delay:calc(1.5s + var(--n)*.1s)}
+@keyframes en{from{opacity:0;transform:translateY(16px)}to{opacity:1}}
+.tag{display:inline-block;font-weight:700;font-size:13px;color:var(--cb);background:rgba(255,253,248,.7);border:1px solid var(--ln);padding:6px 14px;border-radius:99px;margin-bottom:16px}
+.lede{max-width:46ch;margin:18px auto 8px;color:var(--dim);font-size:16.5px}
+.meta{font-size:13px;font-weight:700;color:var(--dim);margin:0 0 26px}
+.crow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:560px;margin:0 auto}
+.cbtn{display:flex;flex-direction:column;align-items:center;gap:9px;padding:18px 8px;border-radius:18px;font-weight:700;font-size:12.5px;box-shadow:var(--sh);transition:box-shadow .3s,translate .15s}
+.cbtn svg{width:22px;height:22px}
+.ig{background:linear-gradient(135deg,#F58529,#DD2A7B 45%,#8134AF 75%,#515BD4);color:#fff}.cl{background:#2563EB;color:#fff}.wa{background:#25D366;color:#07210F}
+.mag:active{scale:.96}
+/* tilt cards */
+.tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .3s var(--ease)}
+.rv{opacity:0;translate:0 28px;transition:opacity .8s var(--ease),translate .8s var(--ease)}
+.rv.show{opacity:1;translate:0 0}
+.gl{background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,255,255,.5));border:1px solid rgba(255,255,255,.9);box-shadow:var(--sh);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+/* services */
+#services{background:linear-gradient(180deg,var(--iv),#EFE9FB 60%,var(--iv))}
+.g2{display:grid;gap:18px}@media(min-width:720px){.g2{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
+.svc{position:relative;border-radius:26px;padding:26px;overflow:visible;--r:radial-gradient(circle at var(--gx,80%) var(--gy,0%),rgba(255,255,255,.9),transparent 55%)}
+.svc::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--r);pointer-events:none;opacity:.7}
+.svc h3{font-size:1.5rem;font-weight:700;margin:56px 0 8px}
+.svc p{margin:0 0 12px;color:var(--dim);font-size:14.5px}
+.svc ul{list-style:none;padding:0;margin:0 0 18px;font-size:13.5px;color:var(--dim)}
+.svc li{display:inline-block;margin:0 6px 6px 0;padding:5px 11px;border-radius:99px;background:rgba(36,84,239,.08)}
+.obj{position:absolute;top:20px;right:22px;width:62px;height:62px;transform:translateZ(60px);filter:drop-shadow(0 18px 14px rgba(19,44,140,.3));animation:bob 5s ease-in-out infinite alternate}
+.o1{border-radius:16px;background:linear-gradient(135deg,#7C9BFF,var(--cb));rotate:14deg}
+.o2{border-radius:50% 50% 8px 8px;background:linear-gradient(160deg,var(--ap),#E3552B)}
+.o3{border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--li) 55%,#6F58E8)}
+.o4{border-radius:12px;background:linear-gradient(135deg,var(--ink),#434657);border:6px solid #fff}
+.cta{display:inline-flex;gap:8px;align-items:center;padding:11px 18px;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;font-size:13.5px;transition:background .25s,gap .25s}
+.cta:hover{background:var(--cb);gap:13px}
+.film{display:flex;gap:10px;margin-bottom:6px;transform:translateZ(30px)}
+.film i{flex:1;height:96px;border-radius:10px;border:5px solid var(--ink);background:linear-gradient(135deg,var(--ap),var(--li) 60%,var(--cb));box-shadow:0 14px 24px -10px rgba(22,23,29,.4)}
+.film i:nth-child(2){background:linear-gradient(200deg,var(--cb),var(--li));translate:0 -10px}.film i:nth-child(3){background:linear-gradient(160deg,var(--bl),var(--ap))}
+.wide h3{margin-top:18px}
+/* work */
+#work{background:linear-gradient(180deg,var(--iv),#E6ECFD 40%,#E6ECFD 80%,var(--iv))}
+.ci{position:absolute;border:2px solid rgba(36,84,239,.22);border-radius:50%}
+.flag{position:relative;border-radius:30px;padding:30px 24px;color:var(--iv);background:linear-gradient(160deg,#1B1D27,#0C0D12);overflow:hidden;margin-bottom:22px;box-shadow:var(--sh)}
+.flag::after{content:"";position:absolute;width:300px;height:300px;right:-90px;top:-100px;border-radius:50%;background:radial-gradient(circle,var(--cb),transparent 70%);opacity:.5}
+.flag>*{position:relative;z-index:1}
+.bdg{display:inline-block;font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px;background:rgba(248,246,240,.12);border:1px solid rgba(248,246,240,.2);margin-bottom:14px}
+.k{font-size:12.5px;color:var(--dim);margin-bottom:6px;font-weight:500}.flag .k,.flag .ds{color:rgba(248,246,240,.7)}
+.flag h3{font-size:clamp(1.9rem,6vw,2.7rem);font-weight:800;margin-bottom:8px}
+.ds{margin:0 0 16px;color:var(--dim);font-size:14.5px;max-width:42ch}
+.wins{position:relative;height:150px;margin-top:22px;perspective:700px;transform-style:preserve-3d}
+.win{position:absolute;left:50%;width:min(300px,78%);height:120px;border-radius:14px;background:linear-gradient(160deg,#fff,#DCE4FF);box-shadow:0 24px 40px -12px rgba(0,0,0,.5);overflow:hidden;color:var(--ink);font:700 11px var(--b);padding:9px 12px}
+.win:nth-child(1){transform:translateX(-50%) translateY(0) rotateY(-18deg) rotateX(8deg);opacity:.55}
+.win:nth-child(2){transform:translateX(-50%) translateY(14px) rotateY(-14deg) rotateX(8deg) translateZ(40px);opacity:.8;background:linear-gradient(160deg,#fff,#FFE3D4)}
+.win:nth-child(3){transform:translateX(-50%) translateY(28px) rotateY(-10deg) rotateX(8deg) translateZ(80px)}
+.win::before{content:"";display:block;width:34px;height:7px;margin-bottom:9px;border-radius:5px;background:radial-gradient(circle at 3px 3.5px,#FF6058 3px,transparent 3.5px) 0 0/12px 7px repeat-x}
+.cs{display:grid;gap:18px}@media(min-width:720px){.cs{grid-template-columns:1fr 1fr}}
+.cas{border-radius:26px;padding:26px}
+.cas h3{font-size:1.65rem;font-weight:700;margin-bottom:8px}
+.lr{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font-size:13px;font-weight:700;padding:10px 16px;border-radius:99px;background:var(--ink);color:#fff;transition:background .25s,translate .25s}
+.pill.p{background:var(--cb)}.pill:hover{background:var(--cbd);translate:0 -2px}
+.flag .pill{background:rgba(248,246,240,.14);border:1px solid rgba(248,246,240,.22)}.flag .pill.p{background:var(--iv);color:var(--ink);border-color:transparent}
+.note{font-size:12.5px;color:var(--dim);margin:18px 0 0}
+/* ota */
+#ota{background:linear-gradient(135deg,var(--bl),#FFE9DD 50%,#E4DCFF)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.chip{font:700 15px var(--d);padding:14px 22px;border-radius:99px;animation:bob 4s ease-in-out infinite alternate}
+.chip:nth-child(2n){animation-duration:5s;animation-delay:-1.5s}.chip:nth-child(3n){animation-duration:6s;animation-delay:-3s}
+/* gbp */
+#gbp{background:var(--pp)}
+.floor{left:-20%;right:-20%;bottom:-10%;height:70%;background-image:linear-gradient(rgba(36,84,239,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(36,84,239,.2) 1px,transparent 1px);background-size:44px 44px;transform:perspective(420px) rotateX(62deg);transform-origin:bottom;-webkit-mask-image:linear-gradient(to top,#000,transparent 85%);mask-image:linear-gradient(to top,#000,transparent 85%);animation:gm 3s linear infinite}
+@keyframes gm{to{background-position:0 44px}}
+.gb{display:grid;gap:16px}@media(min-width:820px){.gb{grid-template-columns:repeat(3,1fr)}}
+.gc{border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.gc h4{font:700 1.2rem var(--d);margin:0}.gc p{margin:0;font-size:13.5px;color:var(--dim)}
+.rt{font:800 2.3rem var(--d);color:var(--cb);letter-spacing:-.03em;margin-top:10px}.rt small{font:700 13px var(--b);color:var(--dim);letter-spacing:0}
+.ac{display:flex;gap:8px;margin-top:12px}.ac a{flex:1;text-align:center;font-size:12.5px;font-weight:700;padding:10px;border-radius:12px;border:1px solid var(--ln);background:#fff;transition:background .2s,color .2s}.ac a:hover{background:var(--ink);color:#fff}
+/* pricing */
+#pricing{background:linear-gradient(180deg,var(--pp),var(--iv))}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(min-width:820px){.pr{grid-template-columns:repeat(4,1fr)}}
+.pb{display:flex;flex-direction:column;justify-content:space-between;min-height:150px;border-radius:22px;padding:20px;font:700 15px/1.25 var(--d);background:#fff;border:1px solid var(--ln);position:relative;overflow:hidden}
+.pb::after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;right:-30px;bottom:-30px;background:radial-gradient(circle,var(--li),transparent 70%);opacity:.6;transition:scale .4s var(--ease)}
+.pb:hover::after{scale:2.2}
+.pb span{font:800 1.25rem var(--d);color:var(--cb);position:relative;z-index:1}
+/* instagram */
+#ig{background:var(--iv)}
+.reels{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none}.reels::-webkit-scrollbar{display:none}
+.reel{flex:0 0 auto;width:112px;aspect-ratio:9/14;border-radius:20px;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700;font-size:13px;color:#fff;transition:translate .3s var(--ease)}
+.reel:hover{translate:0 -8px}
+.reel:nth-child(1){background:linear-gradient(160deg,var(--cb),#0F1E66)}.reel:nth-child(2){background:linear-gradient(160deg,var(--ap),#B8401B)}.reel:nth-child(3){background:linear-gradient(160deg,#8F78F0,#3A2A93)}.reel:nth-child(4){background:linear-gradient(160deg,#2B2E3B,#0C0D12)}
+.reel b{display:block;font-size:18px;margin-bottom:3px}
+/* contact */
+#contact{background:#0C0D12;color:var(--iv);text-align:center;padding:110px 0}
+#contact h2{font-size:clamp(2.4rem,9vw,5rem)}
+#contact p{max-width:40ch;margin:0 auto 28px;color:rgba(248,246,240,.7)}
+.bc{display:flex;flex-direction:column;gap:12px;max-width:420px;margin:0 auto}@media(min-width:760px){.bc{flex-direction:row;max-width:none;justify-content:center}}
+.big{padding:17px 28px;border-radius:99px;font-weight:800;font-size:15px;box-shadow:0 18px 40px -10px rgba(0,0,0,.6)}
+footer{position:relative;z-index:2;text-align:center;padding:40px 22px calc(40px + env(safe-area-inset-bottom,0px));background:#0C0D12;color:rgba(248,246,240,.7);font-size:13px;border-top:1px solid rgba(248,246,240,.12)}
+footer b{color:var(--iv);font-size:15px}footer p{margin:5px 0}
+.fl{display:flex;justify-content:center;gap:18px;margin:14px 0;font-weight:700}.fl a:hover{color:var(--ap)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.curtain{display:none}.rv,.ent{opacity:1;translate:none}.hero h1 .ln span{transform:none}}
+</style>
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><span>D</span><span>D</span><span>S</span></div>
+
+<nav aria-label="Section navigation">
+  <a href="#top" class="mk" aria-label="Back to top">DDS</a>
+  <a href="#services" data-s>Services</a><a href="#work" data-s>Work</a><a href="#pricing" data-s>Pricing</a><a href="#contact" data-s>Contact</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="bg" aria-hidden="true">
+    <svg class="rib" viewBox="0 0 800 420" fill="none" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" x2="1"><stop stop-color="#2454EF"/><stop offset=".5" stop-color="#B9A6FF"/><stop offset="1" stop-color="#FF9A62"/></linearGradient></defs><path d="M-20 300C120 120 240 380 400 220S660 60 820 200" stroke="url(#g1)" stroke-width="26" stroke-linecap="round" opacity=".35"/><path d="M-20 340C140 170 260 400 420 260S680 110 820 250" stroke="url(#g1)" stroke-width="3"/><path d="M-20 270C100 90 260 330 410 180S650 30 820 160" stroke="#16171D" stroke-opacity=".18" stroke-width="1.2"/></svg>
+  </div>
+  <div class="in">
+    <div class="stage" aria-hidden="true">
+      <div class="L" style="--k:-16;left:4%;top:8%"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="L" style="--k:22;right:2%;top:50%"><div class="ring"></div></div>
+      <div class="L" style="--k:-28;right:10%;top:0"><span class="sph"></span></div>
+      <div class="L" style="--k:12;left:12%;bottom:6%"><span class="sph" style="width:34px;background:radial-gradient(circle at 32% 28%,#fff,var(--li) 45%,#5B44D6);animation-duration:4s"></span></div>
+      <div class="word">DDS</div>
+    </div>
+    <div class="tag ent" style="--n:0">Creative &middot; Digital &middot; Growth</div>
+    <h1><span class="ln"><span>We build digital experiences</span></span><span class="ln"><span>that move businesses forward.</span></span></h1>
+    <p class="lede ent" style="--n:3">From powerful websites and hotel digital solutions to creative content and online growth &mdash; we help ambitious businesses build a stronger digital presence.</p>
+    <p class="meta ent" style="--n:4">Based in Jaipur &middot; working with clients across India</p>
+    <div class="crow ent" style="--n:5">
+      <a class="cbtn ig mag" href="https://www.instagram.com/dududigtal_studio/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Follow on Instagram</a>
+      <a class="cbtn cl mag" href="tel:+917014792958"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2.1z"/></svg>Call Now</a>
+      <a class="cbtn wa mag" href="https://wa.me/917014792958?text=Hello%20Tahir!%20I%20found%20DDS%20via%20the%20links%20page%20and%20would%20like%20to%20discuss%20a%20project."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.9 8.4 8.5 8.5 0 0 1-4-1L3 20l1.2-5a8.4 8.4 0 0 1 .9-11A8.5 8.5 0 0 1 17.6 4a8.4 8.4 0 0 1 3.4 7.5z"/></svg>Chat on WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="bg" aria-hidden="true"><span class="orb" style="width:340px;height:340px;right:-120px;top:10%;background:radial-gradient(circle,rgba(36,84,239,.4),transparent 70%)"></span><span class="orb" style="width:300px;height:300px;left:-120px;bottom:6%;background:radial-gradient(circle,rgba(255,154,98,.45),transparent 70%);animation-delay:-8s"></span></div>
+  <div class="in">
+    <div class="lab rv">What we do</div><h2 class="rv">Services</h2>
+    <div class="g2">
+      <div class="svc gl tilt rv"><span class="obj o1"></span><h3>Website Development</h3><p>Modern, responsive and professional websites designed to build brands and generate business enquiries.</p><ul><li>Business Websites</li><li>Hotel &amp; Resort Websites</li><li>Landing Pages</li><li>Website Redesign</li><li>SEO, AEO and GEO</li></ul><a class="cta" href="https://digitaldudustudio.com/#services">Explore Website Services <span>&rarr;</span></a></div>
+      <div class="svc gl tilt rv"><span class="obj o2"></span><h3>Hotel &amp; OTA Solutions</h3><p>Complete digital solutions for hotels and hospitality businesses.</p><ul><li>OTA Listing Setup</li><li>OTA Management</li><li>Booking Platform Integration</li><li>Hotel Website Management</li><li>Direct Booking Support</li></ul><a class="cta" href="https://digitaldudustudio.com/#ota-portfolio">Explore Hotel Solutions <span>&rarr;</span></a></div>
+      <div class="svc gl tilt rv"><span class="obj o3"></span><h3>Google Business Profile &amp; SEO</h3><p>Improve your local online presence and help customers discover your business.</p><ul><li>Google Business Profile Management</li><li>Local SEO</li><li>Business Profile Optimization</li><li>Review Management</li><li>Search Visibility</li></ul><a class="cta" href="https://digitaldudustudio.com/#gbp-portfolio">Explore GBP &amp; SEO Services <span>&rarr;</span></a></div>
+      <div class="svc gl tilt rv wide"><div class="film" aria-hidden="true"><i></i><i></i><i></i></div><h3>Photography &amp; Videography</h3><p>Professional visual content and creative storytelling for businesses and hospitality brands.</p><ul><li>Hotel Photography</li><li>Professional Videography</li><li>Reels &amp; Short-form Videos</li><li>Social Media Creatives</li><li>Promotional Content</li></ul><a class="cta" href="https://digitaldudustudio.com/#photography-gallery">Explore Creative Services <span>&rarr;</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="bg" aria-hidden="true"><i class="ci" style="width:520px;height:520px;right:-200px;top:-120px"></i><i class="ci" style="width:320px;height:320px;right:-100px;top:-20px"></i><i class="ci" style="width:260px;height:260px;left:-120px;bottom:5%"></i></div>
+  <div class="in">
+    <div class="lab rv">Our digital work</div><h2 class="rv">Website Portfolio</h2>
+    <div class="flag rv">
+      <span class="bdg">Featured Project</span><div class="k">Hotel &middot; NH-48, Dudu, Rajasthan</div>
+      <h3>Hotel Highway Queen</h3><p class="ds">Hotel Website Development / Digital Presence / Hospitality Solutions.</p>
+      <div class="lr"><a class="pill p" href="https://hotelhighwayqueen.com/">Visit Website</a><a class="pill" href="https://hotelhighwayqueen.com/queen-links.html">View Project Links</a></div>
+      <div class="wins" aria-hidden="true"><div class="win"></div><div class="win"></div><div class="win">hotelhighwayqueen.com</div></div>
+    </div>
+    <div class="cs">
+      <div class="cas gl tilt rv"><div class="k">Home Stay &amp; Caf&eacute; &middot; Choti Basti, Pushkar</div><h3>Brahma Sarovar Home Stay &amp; Cafe</h3><p class="ds">Homestay Website / Hospitality Digital Presence.</p><div class="lr"><a class="pill p" href="https://bharhmsarovar.github.io/bhrahma/">Visit Website</a><a class="pill" href="https://bharhmsarovar.github.io/bhrahma/pushkar-guide.html">Explore Project</a></div></div>
+      <div class="cas gl tilt rv"><div class="k">Villa &amp; Events &middot; Bagru, Jaipur</div><h3>Sand Dunes Stay</h3><p class="ds">Resort Website / Hospitality Digital Presence.</p><div class="lr"><a class="pill p" href="https://sanddunesstay.com/">Visit Website</a><a class="pill" href="https://sanddunesstay.com/guideblog.html">Sand Hub</a><a class="pill" href="https://sanddunesstay.com/bagru-jaipur-guide.html">Bagru-Jaipur Guide</a></div></div>
+    </div>
+    <p class="note rv">These are client projects built and digitally managed by Digital Dudu Studio &mdash; not businesses owned by DDS.</p>
+  </div>
+</section>
+
+<section id="ota">
+  <div class="bg" aria-hidden="true"><i class="ci" style="width:420px;height:420px;left:-140px;top:-120px;border-color:rgba(255,255,255,.7)"></i><i class="ci" style="width:260px;height:260px;right:-80px;bottom:-90px;border-color:rgba(36,84,239,.25)"></i><span class="orb" style="width:260px;height:260px;right:10%;top:10%;background:radial-gradient(circle,rgba(255,255,255,.8),transparent 70%)"></span></div>
+  <div class="in">
+    <div class="lab rv">OTA platform experience</div><h2 class="rv">Platforms We Work With</h2>
+    <div class="chips rv"><span class="chip gl">Booking.com</span><span class="chip gl">MakeMyTrip</span><span class="chip gl">Goibibo</span><span class="chip gl">Agoda</span><span class="chip gl">Airbnb</span><span class="chip gl">Expedia</span></div>
+    <p class="rv" style="color:var(--dim);font-size:14px;margin:0 0 16px">Listing setup &amp; ongoing management &mdash; verified live client listings below.</p>
+    <a class="cta rv" href="https://digitaldudustudio.com/#ota-portfolio">Explore OTA Portfolio <span>&rarr;</span></a>
+  </div>
+</section>
+
+<section id="gbp">
+  <div class="bg" aria-hidden="true"><div class="floor"></div></div>
+  <div class="in">
+    <div class="lab rv">Local visibility</div><h2 class="rv">Google Business Profile Portfolio</h2>
+    <div class="gb">
+      <div class="gc gl tilt rv"><h4>Hotel Highway Queen</h4><p>NH-48, Dudu, Rajasthan</p><div class="rt">4.4 &#9733; <small>632 reviews</small></div><div class="ac"><a href="https://www.google.com/maps/place/?q=place_id:ChIJTy-7YgARbDkRr8nvAqEwMvM">View Profile</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.6611874,75.187687&amp;destination_place_id=ChIJTy-7YgARbDkRr8nvAqEwMvM">Open Maps</a></div></div>
+      <div class="gc gl tilt rv"><h4>Sand Dunes Stay</h4><p>Rampura Unti, Bagru, Jaipur</p><div class="rt">4.9 &#9733; <small>29 reviews</small></div><div class="ac"><a href="https://www.google.com/maps/place/?q=place_id:ChIJe-TesOA5bDkRDAvSuCb_eg8">View Profile</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.7622785,75.5159287&amp;destination_place_id=ChIJe-TesOA5bDkRDAvSuCb_eg8">Open Maps</a></div></div>
+      <div class="gc gl tilt rv"><h4>Brahma Sarovar Home Stay &amp; Cafe</h4><p>Choti Basti, Pushkar</p><div class="rt">5.0 &#9733; <small>22 reviews</small></div><div class="ac"><a href="https://www.google.com/maps/place/?q=place_id:ChIJq6kiqjbdazkRe8ikXt_2eo8">View Profile</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.4891199,74.5600403&amp;destination_place_id=ChIJq6kiqjbdazkRe8ikXt_2eo8">Open Maps</a></div></div>
+      <div class="gc gl tilt rv"><h4>Highway Courtyard</h4><p>NH-48, Dudu, Rajasthan &middot; GBP only &mdash; no website/OTA</p><div class="rt">4.8 &#9733; <small>197 reviews</small></div><div class="ac"><a href="https://www.google.com/maps/place/?q=place_id:ChIJFRz7wtIVbDkRn2SuPBYvRN8">View Profile</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.6897694,75.2480127&amp;destination_place_id=ChIJFRz7wtIVbDkRn2SuPBYvRN8">Open Maps</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="bg" aria-hidden="true"><span class="orb" style="width:300px;height:300px;left:-100px;top:0;background:radial-gradient(circle,rgba(185,166,255,.5),transparent 70%)"></span></div>
+  <div class="in">
+    <div class="lab rv">Our services &amp; pricing</div><h2 class="rv">Packages</h2>
+    <div class="pr">
+      <a class="pb tilt rv" href="https://digitaldudustudio.com/#pricing-web">Website Development<span>From &#8377;15,000</span></a>
+      <a class="pb tilt rv" href="https://digitaldudustudio.com/#pricing-ota-setup">OTA Listing Setup<span>From &#8377;15,000</span></a>
+      <a class="pb tilt rv" href="https://digitaldudustudio.com/#pricing-ota-management">OTA Management<span>&#8377;15,000/mo</span></a>
+      <a class="pb tilt rv" href="https://digitaldudustudio.com/#pricing-ota-management">Complete Digital Mgmt<span>&#8377;25,000/mo</span></a>
+    </div>
+    <p class="note rv">Photography &amp; videography is quoted on enquiry based on scope and location &mdash; ask on WhatsApp.</p>
+  </div>
+</section>
+
+<section id="ig">
+  <div class="in">
+    <div class="lab rv">Follow our creative work</div><h2 class="rv">Instagram Portfolio</h2>
+    <div class="reels rv">
+      <a class="reel" href="https://www.instagram.com/reel/DgFWUUVzGLw/"><b>&#9654;</b>Reel 01</a>
+      <a class="reel" href="https://www.instagram.com/reel/DaEV83QTnMu/"><b>&#9654;</b>Reel 02</a>
+      <a class="reel" href="https://www.instagram.com/reel/DfZF4CBihs5/"><b>&#9654;</b>Reel 03</a>
+      <a class="reel" href="https://www.instagram.com/reel/DZPq5kGz7_1/"><b>&#9654;</b>Reel 04</a>
+    </div>
+    <p class="note" style="margin:0 0 16px">Reels above are from Hotel Highway Queen&rsquo;s Instagram, managed by DDS.</p>
+    <div class="lr"><a class="pill p" href="https://www.instagram.com/dududigtal_studio/">Explore Instagram (DDS)</a><a class="pill" href="https://www.instagram.com/hotelhighwayqueen">@hotelhighwayqueen</a><a class="pill" href="https://www.instagram.com/brahmasarovarpushkar">@brahmasarovarpushkar</a></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="bg" aria-hidden="true"><span class="orb" style="width:420px;height:420px;left:-140px;bottom:-160px;background:radial-gradient(circle,rgba(36,84,239,.7),transparent 70%)"></span><span class="orb" style="width:320px;height:320px;right:-100px;top:-80px;background:radial-gradient(circle,rgba(255,154,98,.5),transparent 70%);animation-delay:-9s"></span><div class="ring" style="position:absolute;right:8%;bottom:10%;width:120px;opacity:.7"></div></div>
+  <div class="in">
+    <h2 class="rv">Let&rsquo;s build something great.</h2>
+    <p class="rv">Looking for a website, hotel digital solutions, OTA management or creative services? Let&rsquo;s discuss your next project.</p>
+    <div class="bc rv">
+      <a class="big mag" style="background:var(--cb);color:#fff" href="https://wa.me/917014792958?text=Hello%20Tahir!%20I%27d%20like%20to%20start%20a%20project.">Start a Project</a>
+      <a class="big mag" style="background:#25D366;color:#07210F" href="https://wa.me/917014792958?text=Hello%20Tahir!%20I%27d%20like%20to%20discuss%20a%20project.">WhatsApp Us</a>
+      <a class="big mag" style="background:#2563EB;color:#fff" href="tel:+917014792958">Call Our Team</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>DDS &middot; Digital Dudu Studio</b>
+  <p>Jaipur, Rajasthan &middot; Est. 2020 &middot; &ldquo;Where Strategy Meets Craft&rdquo;</p>
+  <div class="fl"><a href="https://digitaldudustudio.com/">Website</a><a href="https://www.instagram.com/dududigtal_studio/">Instagram</a><a href="tel:+917014792958">Call</a></div>
+  <p>&copy; <span id="yr"></span> Digital Dudu Studio. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+var $=function(s){return document.querySelectorAll(s)},red=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+$('a[href^="http"]').forEach(function(a){a.target='_blank';a.rel='noopener noreferrer'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+var nav=$('nav')[0],hero=$('.hero')[0],links=$('nav a[data-s]');
+if(red||!('IntersectionObserver' in window)){$('.rv').forEach(function(e){e.classList.add('show')});nav.classList.add('on')}
+else{
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}})},{threshold:.12});
+ $('.rv').forEach(function(e,i){e.style.transitionDelay=(i%3)*70+'ms';io.observe(e)});
+ new IntersectionObserver(function(es){nav.classList.toggle('on',!es[0].isIntersecting)},{rootMargin:'-80px 0px 0px 0px'}).observe(hero);
+ var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+ $('section[id]').forEach(function(s){spy.observe(s)});
+}
+if(fine&&!red){
+ var st=$('.stage')[0],raf=0,px=0,py=0;
+ addEventListener('pointermove',function(e){px=e.clientX/innerWidth*2-1;py=e.clientY/innerHeight*2-1;if(!raf)raf=requestAnimationFrame(function(){raf=0;st.style.setProperty('--px',px.toFixed(3));st.style.setProperty('--py',py.toFixed(3))})},{passive:true});
+ $('.tilt').forEach(function(c){
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--rx',(-y*9).toFixed(2)+'deg');c.style.setProperty('--ry',(x*11).toFixed(2)+'deg');c.style.setProperty('--gx',((x+.5)*100)+'%');c.style.setProperty('--gy',((y+.5)*100)+'%')});
+  c.addEventListener('pointerleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
+ });
+ $('.mag').forEach(function(b){
+  b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.22)+'px '+((e.clientY-r.top-r.height/2)*.3)+'px'});
+  b.addEventListener('pointerleave',function(){b.style.translate=''});
+ });
+}
+})();
+</script>
+</body>
+</html>
