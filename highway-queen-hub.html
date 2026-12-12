@@ -140,6 +140,23 @@ footer p+p{margin-top:8px}
 @media(hover:hover){.kt:hover{transform:translateY(-5px);background:rgba(255,255,255,.14)}.kt:hover .ki{transform:rotate(-8deg) scale(1.1)}.btn:hover{transform:translateY(-3px)}.fc:hover{transform:translateY(-6px);box-shadow:0 26px 40px -18px rgba(120,0,0,.65)}.fc:hover .go{gap:14px;background:var(--red-d)}.nav a:hover{background:var(--red);color:#fff}.grp li a:hover{padding-left:8px;color:var(--red)}.sb:hover{background:var(--red);color:#fff}.sb.f:hover{background:#0A6633}.ota a:hover{transform:translateY(-2px);border-color:var(--gold)}}
 @media(min-width:700px){.key{padding:34px 28px 28px}.kg{grid-template-columns:repeat(3,1fr)}.kt:last-child:nth-child(3n+1){grid-column:1/-1}.kt:last-child:nth-child(3n+2){grid-column:span 2}body{padding-bottom:0}.sticky{display:none}.cta{grid-template-columns:repeat(3,1fr)}.btn{flex-direction:column;gap:6px;min-height:92px}.feat,.rooms{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr 1fr}.ota{grid-template-columns:repeat(3,1fr)}.room h3{padding-right:0;margin-top:8px}.row{grid-template-columns:1fr}}
 @media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+/* highway travel routes */
+.rhead{display:flex;align-items:center;gap:10px;margin:28px 0 10px}
+.rhead:first-of-type{margin-top:18px}
+.rico{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;font-size:18px;border-radius:10px;background:var(--gold)}
+.rhead h3{font-size:22px;line-height:1.15}
+.rhead p{font-size:13.5px;color:var(--muted);margin-left:auto;text-align:right;max-width:40ch}
+.rgrid{display:grid;gap:14px;margin-bottom:8px}
+.rcard{position:relative;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:16px;padding:18px 16px 16px;box-shadow:0 8px 18px -12px rgba(0,0,0,.35);transition:transform .25s,box-shadow .25s}
+.rcard.g2{border-top-color:var(--gold)}.rcard.g3{border-top-color:var(--green)}.rcard.g4{border-top-color:var(--red-d)}
+.rcard h4{font-size:19.5px;line-height:1.2;font-family:"Cormorant Garamond",Georgia,serif}
+.rcard .rstat{display:inline-flex;gap:6px;font-size:12px;font-weight:700;color:var(--red-d);background:var(--bg2);padding:4px 10px;border-radius:999px;margin:9px 0}
+.rcard p.rd{font-size:14px;color:var(--ink2);margin:0 0 14px}
+.rcard .go{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:var(--red);padding:9px 14px;border-radius:12px;font-size:14px;transition:gap .2s,background .2s}
+.rcard .go i{font-style:normal;animation:nudge 1.4s infinite}
+@media(min-width:700px){.rgrid{grid-template-columns:repeat(2,1fr)}.rhead{margin-top:34px}}
+@media(min-width:960px){.rgrid{grid-template-columns:repeat(3,1fr)}}
+@media(hover:hover){.rcard:hover{transform:translateY(-5px);box-shadow:0 20px 32px -16px rgba(120,0,0,.5)}.rcard:hover .go{gap:11px;background:var(--red-d)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script type="application/ld+json">
@@ -195,7 +212,7 @@ footer p+p{margin-top:8px}
     <a class="fc" href="https://hotelhighwayqueen.com/restaurant_final.html"><span class="tag">Menu</span><h3>Queen Restaurant Menu</h3><p>The full pure veg menu with prices: Queen Spl. Thali, North Indian, South Indian, pizza, chai and more.</p><span class="go">See menu &amp; prices <i>→</i></span></a>
   </div>
   <nav class="nav" aria-label="Jump to a section">
-    <a href="#key">Key pages</a><a href="#rooms">Rooms 30% OFF</a><a href="#food">Restaurant</a><a href="#travellers">Travellers</a><a href="#events">Events</a><a href="#routes">Routes</a><a href="#near">Near Dudu</a><a href="#menu">Menu prices</a><a href="#directions">Directions</a><a href="#book">Book online</a><a href="#faq">FAQ</a>
+    <a href="#key">Key pages</a><a href="#rooms">Rooms 30% OFF</a><a href="#food">Restaurant</a><a href="#travellers">Travellers</a><a href="#events">Events</a><a href="#routes">Routes</a><a href="#near">Near Dudu</a><a href="#highway-travel-routes">Highway Routes</a><a href="#menu">Menu prices</a><a href="#directions">Directions</a><a href="#book">Book online</a><a href="#faq">FAQ</a>
   </nav>
 </section>
 
@@ -285,6 +302,43 @@ footer p+p{margin-top:8px}
       <li><a href="https://hotelhighwayqueen.com/faq-hotel-highway-queen.html">Hotel FAQ</a></li>
       <li><a href="https://hotelhighwayqueen.com/highway-hotel-review-nh48-4star.html">4.8★ guest reviews</a></li></ul></div>
   </div>
+</section>
+
+<section id="highway-travel-routes" aria-labelledby="h-htr">
+  <h2 id="h-htr">Explore Highway Routes Across Rajasthan &amp; North India</h2>
+  <p class="lead">Planning a road trip between Rajasthan's major cities, Delhi, Gujarat or popular tourist destinations? Explore our highway route guides for useful travel information, estimated driving distances, journey times and convenient food and rest stops at Hotel Highway Queen, Dudu, on NH-48.</p>
+
+  <div class="rhead"><span class="rico" aria-hidden="true">🏜️</span><h3>Rajasthan Highway Routes</h3></div>
+  <div class="rgrid">
+    <article class="rcard"><h4>Udaipur ↔ Jaipur</h4><span class="rstat">~395–400 km · ~6.5–7 hrs</span><p class="rd">A 24-hour AC halt on the Udaipur–Jaipur stretch of NH-48, with clean washrooms and free parking for a proper break.</p><a class="go" href="https://hotelhighwayqueen.com/udaipur-jaipur-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard"><h4>Jodhpur ↔ Jaipur</h4><span class="rstat">~366 km · ~6–6.5 hrs</span><p class="rd">Open 24 hours for food, rest, parking and rooms on the Ajmer–Beawar stretch between Jodhpur and Jaipur.</p><a class="go" href="https://hotelhighwayqueen.com/jodhpur-jaipur-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard"><h4>Jaisalmer ↔ Jaipur</h4><span class="rstat">~500–560 km · ~9–10 hrs</span><p class="rd">24-hour AC dining, clean washrooms and free parking at the halfway point of the long Jaisalmer–Jaipur drive.</p><a class="go" href="https://hotelhighwayqueen.com/jaisalmer-jaipur-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard"><h4>Mount Abu ↔ Jaipur</h4><span class="rstat">~490–494 km · ~7–8 hrs</span><p class="rd">24-hour AC dining with pure-veg thali and Jain food — stop here before the ghat-road climb to Mount Abu.</p><a class="go" href="https://hotelhighwayqueen.com/mount-abu-jaipur-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard"><h4>Pushkar ↔ Jaipur</h4><span class="rstat">~142–166 km · ~3–4 hrs</span><p class="rd">A relaxed 24-hour stop for Pushkar–Jaipur tourist-circuit day trips, with AC dining and free parking.</p><a class="go" href="https://hotelhighwayqueen.com/pushkar-jaipur-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+  </div>
+
+  <div class="rhead"><span class="rico" aria-hidden="true">🛣️</span><h3>Delhi &amp; NCR Highway Routes</h3></div>
+  <div class="rgrid">
+    <article class="rcard g2"><h4>Jodhpur ↔ Delhi</h4><span class="rstat">~640–650 km · ~11–12 hrs</span><p class="rd">A planned break on this long NH-48 drive, open 24 hours, with AC rooms to split the journey overnight.</p><a class="go" href="https://hotelhighwayqueen.com/jodhpur-delhi-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard g2"><h4>Udaipur ↔ Delhi</h4><span class="rstat">~660 km · ~10–11 hrs</span><p class="rd">A proper overnight break on the classic NH-48 route via Jaipur and Ajmer, not just a fuel stop.</p><a class="go" href="https://hotelhighwayqueen.com/udaipur-delhi-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard g2"><h4>Jaisalmer ↔ Delhi</h4><span class="rstat">~780–840 km · ~13–14+ hrs</span><p class="rd">An overnight stop with AC rooms and a 24-hour kitchen on this long haul via Jaipur–Ajmer–Jodhpur.</p><a class="go" href="https://hotelhighwayqueen.com/jaisalmer-delhi-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard g2"><h4>Mount Abu ↔ Delhi</h4><span class="rstat">~750–780 km · ~11–12+ hrs</span><p class="rd">A 24-hour halfway hotel &amp; dhaba with AC rooms, pure-veg dining and free bus/truck parking.</p><a class="go" href="https://hotelhighwayqueen.com/mount-abu-delhi-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard g2"><h4>Pushkar ↔ Delhi</h4><span class="rstat">~410–415 km · ~7+ hrs</span><p class="rd">A 24-hour hotel &amp; dhaba ideal for Brahma temple pilgrims and weekend travellers, with AC rooms and free parking.</p><a class="go" href="https://hotelhighwayqueen.com/pushkar-delhi-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+  </div>
+
+  <div class="rhead"><span class="rico" aria-hidden="true">🌉</span><h3>Gujarat Highway Routes</h3></div>
+  <div class="rgrid">
+    <article class="rcard g3"><h4>Ahmedabad ↔ Jaipur</h4><span class="rstat">~659 km · ~11–12 hrs</span><p class="rd">The halfway halt for the Ahmedabad–Jaipur drive, with free truck/bus parking and 24/7 veg dining.</p><a class="go" href="https://hotelhighwayqueen.com/ahmedabad-jaipur-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard g3"><h4>Ahmedabad ↔ Delhi</h4><span class="rstat">24-hour stop · NH-48</span><p class="rd">An overnight break between Jaipur &amp; Ajmer for Ahmedabad–Delhi drivers, with AC rooms and free truck &amp; bus parking.</p><a class="go" href="https://hotelhighwayqueen.com/ahmedabad-delhi-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+  </div>
+
+  <div class="rhead"><span class="rico" aria-hidden="true">🚌</span><h3>Gurgaon &amp; Weekend Travel Routes</h3></div>
+  <div class="rgrid">
+    <article class="rcard g4"><h4>Gurgaon ↔ Ajmer</h4><span class="rstat">~375–380 km · ~6–6.5 hrs</span><p class="rd">A clean, quick, family-friendly 24-hour halt with AC dining, AC rooms and free parking.</p><a class="go" href="https://hotelhighwayqueen.com/gurgaon-ajmer-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard g4"><h4>Gurgaon ↔ Udaipur</h4><span class="rstat">~630–635 km · ~10+ hrs</span><p class="rd">The best halfway halt on this long highway — rest, eat and refuel at the midpoint with pure-veg &amp; Jain food.</p><a class="go" href="https://hotelhighwayqueen.com/gurgaon-udaipur-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+    <article class="rcard g4"><h4>Gurgaon ↔ Pushkar</h4><span class="rstat">24-hour stop · NH-48</span><p class="rd">A comfortable overnight halt for your Pushkar weekend or pilgrimage trip, with AC rooms and free parking.</p><a class="go" href="https://hotelhighwayqueen.com/gurgaon-pushkar-highway-stop-dudu-nh48.html">Explore Route <i>→</i></a></article>
+  </div>
+  <p class="note">Distances and journey times are approximate and vary by traffic and route. Check Google Maps for the actual driving distance before you travel.</p>
 </section>
 
 <section id="menu" aria-labelledby="h-menu">
